@@ -1,0 +1,93 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>InfinityCraft</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <!-- Troque favicon.svg por sua arte oficial se desejar personalizar mais. -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="brand">
+        <a href="index.html"><img src="logo.png" alt="Logo InfinityCraft" class="brand-logo" /></a>
+      </div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="servidor.html">Servidor</a></li>
+        <li><a href="quem-somos.html">Quem Somos</a></li>
+        <li><a href="plugins.html">Plugins</a></li>
+        <li><a href="redes.html">Redes Sociais</a></li>
+      </ul>
+      <button id="server-panel-btn">Painel do Servidor</button>
+    </nav>
+
+    <main>
+      <section class="section">
+        <div class="card">
+          <h2>Plugins do InfinityCraft</h2>
+          <div class="plugin-list">
+            <div class="plugin-item">
+              <h3>EssentialsX 2.22.0</h3>
+              <p>
+                Comandos base para qualidade de vida: /home, /sethome, /spawn, /tpa, /pay. Mensagens e limites
+                ajustáveis no arquivo <code>plugins/Essentials/config.yml</code>.
+              </p>
+              <p><strong>Jogador:</strong> defina casa com <code>/sethome</code>, volte com <code>/home</code> e envie TP com
+                <code>/tpa nick</code>.</p>
+            </div>
+            <div class="plugin-item">
+              <h3>FirstJoinPlus</h3>
+              <p>
+                Mensagem e kit de boas-vindas automáticos para novos jogadores. Pode tocar som, título e comandos
+                extras na primeira entrada.
+              </p>
+            </div>
+            <div class="plugin-item">
+              <h3>LockettePro 2.11.1</h3>
+              <p>
+                Trava baús e portas via placa, evitando roubos no survival vanilla.
+              </p>
+              <p><strong>Jogador:</strong> coloque uma placa no bloco e escreva <code>[Private]</code> na 1ª linha; adicione
+                nomes de amigos nas linhas seguintes.</p>
+            </div>
+            <div class="plugin-item">
+              <h3>TreeAssist</h3>
+              <p>
+                Quebra um bloco do tronco e a árvore inteira cai; replanta automaticamente com muda correspondente.
+              </p>
+              <p><strong>Jogador:</strong> basta derrubar a árvore com machado; o plugin replanta.</p>
+            </div>
+          </div>
+          <!-- Adicione mais plugins e detalhes quando novos módulos estiverem prontos. -->
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Plugins afinados semanalmente para manter desempenho e equilíbrio.</p>
+    </footer>
+
+    <div id="login-modal" class="modal" aria-hidden="true">
+      <div class="login-modal" role="dialog" aria-modal="true" aria-labelledby="login-title">
+        <button id="login-close" class="close-modal" aria-label="Fechar">×</button>
+        <h3 id="login-title">Painel do Servidor</h3>
+        <form id="login-form">
+          <div class="form-field">
+            <label for="username">Usuário</label>
+            <input id="username" name="username" type="text" required autocomplete="username" />
+          </div>
+          <div class="form-field">
+            <label for="password">Senha</label>
+            <input id="password" name="password" type="password" required autocomplete="current-password" />
+          </div>
+          <div id="login-feedback" class="login-feedback"></div>
+          <button class="button primary" type="submit">Entrar</button>
+        </form>
+      </div>
+    </div>
+
+    <script defer src="script.js"></script>
+  </body>
+</html>

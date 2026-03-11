@@ -1,0 +1,95 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>InfinityCraft</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <!-- Troque favicon.svg por sua arte oficial se desejar personalizar mais. -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="brand">
+        <a href="index.html"><img src="logo.png" alt="Logo InfinityCraft" class="brand-logo" /></a>
+      </div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="servidor.html">Servidor</a></li>
+        <li><a href="quem-somos.html">Quem Somos</a></li>
+        <li><a href="plugins.html">Plugins</a></li>
+        <li><a href="redes.html">Redes Sociais</a></li>
+      </ul>
+      <button id="server-panel-btn">Painel do Servidor</button>
+    </nav>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <p class="eyebrow">Servidor Oficial</p>
+          <h1>InfinityCraft</h1>
+          <p>
+            Servidor vanilla focado em jogabilidade pura, com eventos recorrentes para movimentar a
+            comunidade. Valorizamos criatividade, colaboração e conquistas épicas no survival raiz.
+          </p>
+        </div>
+        <div class="hero-image">
+          <span><img src="versaobeta.png" alt="Banner do Servidor InfinityCraft" /></span>
+          <!-- Substitua este espaço por um banner ou vídeo do servidor. -->
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="card ip-card">
+          <strong>IP DO SERVIDOR</strong>
+          <p>http://infinitycraft.serveminecraft.net:25565</p>
+          <div class="button-row">
+            <button class="button secondary" data-copy-ip>Copiar IP</button>
+          </div>
+        </div>
+        <div class="card">
+          <strong style="color: var(--purple); letter-spacing: 0.18em;">DISCORD OFICIAL</strong>
+          <p>Participe do Discord para avisos, eventos e suporte rápido da staff.</p>
+          <div class="button-row">
+            <button class="button primary" data-discord-link="https://discord.gg/wW4NmWCj">
+              Abrir Discord
+            </button>
+            <a
+              class="button secondary"
+              href="https://discord.gg/wW4NmWCj"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Ver canal
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Futuras imagens e histórias serão adicionadas conforme a comunidade cresce.</p>
+    </footer>
+
+    <div id="login-modal" class="modal" aria-hidden="true">
+      <div class="login-modal" role="dialog" aria-modal="true" aria-labelledby="login-title">
+        <button id="login-close" class="close-modal" aria-label="Fechar">×</button>
+        <h3 id="login-title">Painel do Servidor</h3>
+        <form id="login-form">
+          <div class="form-field">
+            <label for="username">Usuário</label>
+            <input id="username" name="username" type="text" required autocomplete="username" />
+          </div>
+          <div class="form-field">
+            <label for="password">Senha</label>
+            <input id="password" name="password" type="password" required autocomplete="current-password" />
+          </div>
+          <div id="login-feedback" class="login-feedback"></div>
+          <button class="button primary" type="submit">Entrar</button>
+        </form>
+      </div>
+    </div>
+
+    <script defer src="script.js"></script>
+  </body>
+</html>

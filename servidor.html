@@ -1,0 +1,104 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>InfinityCraft</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <!-- Troque favicon.svg por sua arte oficial se desejar personalizar mais. -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="brand">
+        <a href="index.html"><img src="logo.png" alt="Logo InfinityCraft" class="brand-logo" /></a>
+      </div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="servidor.html">Servidor</a></li>
+        <li><a href="quem-somos.html">Quem Somos</a></li>
+        <li><a href="plugins.html">Plugins</a></li>
+        <li><a href="redes.html">Redes Sociais</a></li>
+      </ul>
+      <button id="server-panel-btn">Painel do Servidor</button>
+    </nav>
+
+    <main>
+      <section class="section">
+        <div class="hero">
+          <div class="hero-content">
+            <h1>Servidor InfinityCraft</h1>
+            <p>
+              Conecte-se a um mundo vanilla, estável e pronto para survival raiz, com eventos sazonais que
+              reúnem a comunidade sem alterar a essência do jogo. A equipe monitora desempenho e garante
+              estabilidade 24/7.
+            </p>
+          </div>
+          <div class="hero-image">
+            <span><img src="servidorpg.png" alt="Base ou lobby do InfinityCraft" /></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="card">
+          <h2>Informações principais</h2>
+          <div class="info-block">
+            <p><strong>IP:</strong> <span class="info-value-inline">http://infinitycraft.serveminecraft.net:25565</span></p>
+            <p><strong>Versão:</strong> <span class="info-value-inline">1.20.4 (vanilla + eventos sazonais)</span></p>
+            <p>
+              <strong>Discord:</strong>
+              <span class="info-value-inline">
+                <a href="https://discord.gg/wW4NmWCj">https://discord.gg/wW4NmWCj</a>
+              </span>
+            </p>
+            <p>
+              <strong>Sobre:</strong>
+              <span class="info-value-inline">
+                Survival raiz com eventos temáticos (caça ao tesouro, bosses semanais) e foco em convivência. Sem
+                pay-to-win: progresso é só jogando.
+              </span>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="card">
+          <h2>Status do servidor</h2>
+          <p>Monitoramento automático e indicadores em tempo real.</p>
+          <div class="status-badge">
+            <span class="status-dot"></span>
+            Online agora
+          </div>
+          <!-- Troque o texto acima pela API do status quando disponível. -->
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Atualizações semanais e manutenção programada em breve.</p>
+    </footer>
+
+    <div id="login-modal" class="modal" aria-hidden="true">
+      <div class="login-modal" role="dialog" aria-modal="true" aria-labelledby="login-title">
+        <button id="login-close" class="close-modal" aria-label="Fechar">×</button>
+        <h3 id="login-title">Painel do Servidor</h3>
+        <form id="login-form">
+          <div class="form-field">
+            <label for="username">Usuário</label>
+            <input id="username" name="username" type="text" required autocomplete="username" />
+          </div>
+          <div class="form-field">
+            <label for="password">Senha</label>
+            <input id="password" name="password" type="password" required autocomplete="current-password" />
+          </div>
+          <div id="login-feedback" class="login-feedback"></div>
+          <button class="button primary" type="submit">Entrar</button>
+        </form>
+      </div>
+    </div>
+
+    <script defer src="script.js"></script>
+  </body>
+</html>
