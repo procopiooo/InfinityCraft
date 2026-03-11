@@ -44,7 +44,7 @@
         <div class="card">
           <h2>Informações principais</h2>
           <div class="info-block">
-            <p><strong>IP:</strong> <span class="info-value-inline">http://infinitycraft.serveminecraft.net:25565</span></p>
+            <p><strong>IP:</strong> <span class="info-value-inline">infinitycraft.serveminecraft.net:25565</span></p>
             <p><strong>Versão:</strong> <span class="info-value-inline">1.20.4 (vanilla + eventos sazonais)</span></p>
             <p>
               <strong>Discord:</strong>
@@ -66,12 +66,12 @@
       <section class="section">
         <div class="card">
           <h2>Status do servidor</h2>
-          <p>Monitoramento automático e indicadores em tempo real.</p>
-          <div class="status-badge">
+          <p>Monitoramento automático consultando o host real do servidor.</p>
+          <div class="status-badge" id="server-status" data-host="infinitycraft.serveminecraft.net" data-port="25565">
             <span class="status-dot"></span>
-            Online agora
+            Checando...
           </div>
-          <!-- Troque o texto acima pela API do status quando disponível. -->
+          <small class="status-hint">Atualiza a cada 60s (API mcsrvstat.us)</small>
         </div>
       </section>
     </main>

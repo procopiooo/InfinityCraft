@@ -152,6 +152,10 @@ nav a:hover {
   padding: 3rem 2rem 3rem;
 }
 
+.section > .card + .card {
+  margin-top: 1.5rem;
+}
+
 .section h2 {
   margin-top: 0;
   margin-bottom: 1rem;
@@ -225,6 +229,31 @@ nav a:hover {
   border-radius: 50%;
   background: var(--green);
   display: inline-block;
+}
+
+.status-offline {
+  background: rgba(248, 113, 113, 0.18);
+  color: #fca5a5;
+}
+
+.status-offline .status-dot {
+  background: #f87171;
+}
+
+.status-online {
+  background: rgba(52, 211, 153, 0.15);
+  color: var(--green);
+}
+
+.status-online .status-dot {
+  background: var(--green);
+}
+
+.status-hint {
+  display: block;
+  margin-top: 0.5rem;
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 0.85rem;
 }
 
 .grid-2 {
